@@ -1,0 +1,290 @@
+[
+ {
+  "start": 0.0,
+  "wend": 1.078,
+  "text": "Mata kamu *kedutan?*",
+  "end": 1.038
+ },
+ {
+  "start": 1.038,
+  "wend": 2.155,
+  "text": "Itu bukan pertanda",
+  "end": 2.1149999999999998
+ },
+ {
+  "start": 2.1149999999999998,
+  "wend": 3.079,
+  "text": "kalo lagi ada",
+  "end": 3.039
+ },
+ {
+  "start": 3.039,
+  "wend": 3.541,
+  "text": "yang *kangen,*",
+  "end": 3.891
+ },
+ {
+  "start": 4.521,
+  "wend": 5.61,
+  "text": "tapi otot kecil",
+  "end": 5.57
+ },
+ {
+  "start": 5.57,
+  "wend": 6.485,
+  "text": "ini yang lagi",
+  "end": 6.445
+ },
+ {
+  "start": 6.445,
+  "wend": 7.01,
+  "text": "*korsleting.*",
+  "end": 7.359999999999999
+ },
+ {
+  "start": 7.584,
+  "wend": 8.162,
+  "text": "Namanya",
+  "end": 8.122000000000002
+ },
+ {
+  "start": 8.122000000000002,
+  "wend": 9.598,
+  "text": "*orbicularis oculi,*",
+  "end": 9.558000000000002
+ },
+ {
+  "start": 9.558000000000002,
+  "wend": 10.676,
+  "text": "otot yang tugasnya",
+  "end": 10.636000000000001
+ },
+ {
+  "start": 10.636000000000001,
+  "wend": 11.932,
+  "text": "*menutup* mata kamu.",
+  "end": 12.334000000000001
+ },
+ {
+  "start": 12.334000000000001,
+  "wend": 13.054,
+  "text": "Otot ini",
+  "end": 13.014000000000001
+ },
+ {
+  "start": 13.014000000000001,
+  "wend": 14.413,
+  "text": "digerakkan oleh *saraf.*",
+  "end": 14.763
+ },
+ {
+  "start": 14.956000000000001,
+  "wend": 15.877,
+  "text": "Kalau sarafnya",
+  "end": 15.837000000000002
+ },
+ {
+  "start": 15.837000000000002,
+  "wend": 16.405,
+  "text": "*kecapean,*",
+  "end": 16.628
+ },
+ {
+  "start": 16.628,
+  "wend": 17.178,
+  "text": "dia mulai",
+  "end": 17.138
+ },
+ {
+  "start": 17.138,
+  "wend": 18.368,
+  "text": "ngirim *sinyal sendiri*",
+  "end": 18.328
+ },
+ {
+  "start": 18.328,
+  "wend": 19.219,
+  "text": "padahal kamu",
+  "end": 19.179000000000002
+ },
+ {
+  "start": 19.179000000000002,
+  "wend": 19.729,
+  "text": "nggak lagi",
+  "end": 19.689
+ },
+ {
+  "start": 19.689,
+  "wend": 20.749,
+  "text": "nyuruh apa-apa.",
+  "end": 21.099
+ },
+ {
+  "start": 21.415,
+  "wend": 22.22,
+  "text": "Hasilnya,",
+  "end": 22.398
+ },
+ {
+  "start": 22.398,
+  "wend": 23.507,
+  "text": "otot *kontraksi*",
+  "end": 23.467000000000002
+ },
+ {
+  "start": 23.467000000000002,
+  "wend": 24.148,
+  "text": "sebentar,",
+  "end": 24.108
+ },
+ {
+  "start": 24.108,
+  "wend": 24.576,
+  "text": "*lepas,*",
+  "end": 24.796
+ },
+ {
+  "start": 24.796,
+  "wend": 25.97,
+  "text": "terus *kontraksi* lagi.",
+  "end": 26.358
+ },
+ {
+  "start": 26.358,
+  "wend": 27.19,
+  "text": "Itu yang kamu",
+  "end": 27.150000000000002
+ },
+ {
+  "start": 27.150000000000002,
+  "wend": 28.458,
+  "text": "rasain sebagai *kedutan.*",
+  "end": 28.808
+ },
+ {
+  "start": 28.95,
+  "wend": 29.633,
+  "text": "Pemicunya",
+  "end": 29.593
+ },
+ {
+  "start": 29.593,
+  "wend": 30.597,
+  "text": "biasanya sepele,",
+  "end": 30.911
+ },
+ {
+  "start": 30.911,
+  "wend": 31.787,
+  "text": "*kurang tidur,*",
+  "end": 31.747
+ },
+ {
+  "start": 31.747,
+  "wend": 33.04,
+  "text": "*kebanyakan kafein,*",
+  "end": 33.228
+ },
+ {
+  "start": 33.228,
+  "wend": 34.156,
+  "text": "mata kelamaan",
+  "end": 34.116
+ },
+ {
+  "start": 34.116,
+  "wend": 34.866,
+  "text": "*natap layar,*",
+  "end": 35.179
+ },
+ {
+  "start": 35.179,
+  "wend": 36.021,
+  "text": "sama *stres.*",
+  "end": 36.362
+ },
+ {
+  "start": 36.362,
+  "wend": 37.09,
+  "text": "Kabar baiknya,",
+  "end": 37.050000000000004
+ },
+ {
+  "start": 37.050000000000004,
+  "wend": 38.122,
+  "text": "kedutan begini",
+  "end": 38.082
+ },
+ {
+  "start": 38.082,
+  "wend": 38.982,
+  "text": "hampir selalu",
+  "end": 38.942
+ },
+ {
+  "start": 38.942,
+  "wend": 39.842,
+  "text": "*nggak berbahaya*",
+  "end": 39.802
+ },
+ {
+  "start": 39.802,
+  "wend": 40.358,
+  "text": "dan bakal",
+  "end": 40.318
+ },
+ {
+  "start": 40.318,
+  "wend": 41.218,
+  "text": "*hilang sendiri.*",
+  "end": 41.568000000000005
+ },
+ {
+  "start": 41.754,
+  "wend": 42.682,
+  "text": "Kecuali kalau",
+  "end": 42.642
+ },
+ {
+  "start": 42.642,
+  "wend": 43.925,
+  "text": "udah *berminggu-minggu*",
+  "end": 43.885
+ },
+ {
+  "start": 43.885,
+  "wend": 44.636,
+  "text": "nggak berhenti",
+  "end": 44.815
+ },
+ {
+  "start": 44.815,
+  "wend": 46.159,
+  "text": "atau mulai *merembet*",
+  "end": 46.119
+ },
+ {
+  "start": 46.119,
+  "wend": 47.276,
+  "text": "ke bagian wajah lain.",
+  "end": 47.652
+ },
+ {
+  "start": 47.652,
+  "wend": 48.699,
+  "text": "Kalau begitu,",
+  "end": 48.659
+ },
+ {
+  "start": 48.659,
+  "wend": 49.909,
+  "text": "periksain ke *dokter.*",
+  "end": 50.291000000000004
+ },
+ {
+  "start": 50.291000000000004,
+  "wend": 50.839,
+  "text": "Jadi,",
+  "end": 51.36666666666667
+ }
+]
