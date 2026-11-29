@@ -1,0 +1,623 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.65,
+  "words": [
+   {
+    "text": "JANGAN",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "PERNAH",
+    "start": 0.32,
+    "end": 0.65
+   }
+  ]
+ },
+ {
+  "start": 0.65,
+  "end": 1.42102,
+  "words": [
+   {
+    "text": "NAHAN",
+    "start": 0.65,
+    "end": 0.92
+   },
+   {
+    "text": "BERSIN",
+    "start": 0.92,
+    "end": 1.42102
+   }
+  ]
+ },
+ {
+  "start": 1.42102,
+  "end": 2.24,
+  "words": [
+   {
+    "text": "INI",
+    "start": 1.42102,
+    "end": 1.6
+   },
+   {
+    "text": "ALASANNYA",
+    "start": 1.6,
+    "end": 2.24
+   }
+  ]
+ },
+ {
+  "start": 2.24,
+  "end": 2.69,
+  "words": [
+   {
+    "text": "BERSIN",
+    "start": 2.24,
+    "end": 2.56
+   },
+   {
+    "text": "ITU",
+    "start": 2.56,
+    "end": 2.69
+   }
+  ]
+ },
+ {
+  "start": 2.69,
+  "end": 3.32,
+  "words": [
+   {
+    "text": "LEDAKAN",
+    "start": 2.69,
+    "end": 3.04
+   },
+   {
+    "text": "UDARA",
+    "start": 3.04,
+    "end": 3.32
+   }
+  ]
+ },
+ {
+  "start": 3.32,
+  "end": 4.135351,
+  "words": [
+   {
+    "text": "DARI",
+    "start": 3.32,
+    "end": 3.69
+   },
+   {
+    "text": "PARU-PARU",
+    "start": 3.69,
+    "end": 4.135351
+   }
+  ]
+ },
+ {
+  "start": 4.135351,
+  "end": 4.55,
+  "words": [
+   {
+    "text": "KALAU",
+    "start": 4.135351,
+    "end": 4.44
+   },
+   {
+    "text": "LO",
+    "start": 4.44,
+    "end": 4.55
+   }
+  ]
+ },
+ {
+  "start": 4.55,
+  "end": 5.21,
+  "words": [
+   {
+    "text": "TUTUP",
+    "start": 4.55,
+    "end": 4.85
+   },
+   {
+    "text": "HIDUNG",
+    "start": 4.85,
+    "end": 5.21
+   }
+  ]
+ },
+ {
+  "start": 5.21,
+  "end": 5.788639,
+  "words": [
+   {
+    "text": "DAN",
+    "start": 5.21,
+    "end": 5.57
+   },
+   {
+    "text": "MULUT",
+    "start": 5.57,
+    "end": 5.788639
+   }
+  ]
+ },
+ {
+  "start": 5.788639,
+  "end": 6.56,
+  "words": [
+   {
+    "text": "TEKANANNYA",
+    "start": 5.788639,
+    "end": 6.31
+   },
+   {
+    "text": "NGGAK",
+    "start": 6.31,
+    "end": 6.56
+   }
+  ]
+ },
+ {
+  "start": 6.56,
+  "end": 6.939184,
+  "words": [
+   {
+    "text": "HILANG",
+    "start": 6.56,
+    "end": 6.939184
+   }
+  ]
+ },
+ {
+  "start": 6.939184,
+  "end": 7.38,
+  "words": [
+   {
+    "text": "DIA",
+    "start": 6.939184,
+    "end": 7.14
+   },
+   {
+    "text": "CARI",
+    "start": 7.14,
+    "end": 7.38
+   }
+  ]
+ },
+ {
+  "start": 7.38,
+  "end": 8.094195000000001,
+  "words": [
+   {
+    "text": "JALAN",
+    "start": 7.38,
+    "end": 7.68
+   },
+   {
+    "text": "LAIN",
+    "start": 7.68,
+    "end": 8.094195000000001
+   }
+  ]
+ },
+ {
+  "start": 8.094195000000001,
+  "end": 8.770340000000001,
+  "words": [
+   {
+    "text": "PERTAMA",
+    "start": 8.094195000000001,
+    "end": 8.770340000000001
+   }
+  ]
+ },
+ {
+  "start": 8.770340000000001,
+  "end": 9.437846,
+  "words": [
+   {
+    "text": "KE",
+    "start": 8.770340000000001,
+    "end": 8.9
+   },
+   {
+    "text": "TELINGA",
+    "start": 8.9,
+    "end": 9.437846
+   }
+  ]
+ },
+ {
+  "start": 9.437846,
+  "end": 10.05,
+  "words": [
+   {
+    "text": "GENDANG",
+    "start": 9.437846,
+    "end": 9.76
+   },
+   {
+    "text": "TELINGA",
+    "start": 9.76,
+    "end": 10.05
+   }
+  ]
+ },
+ {
+  "start": 10.05,
+  "end": 10.638027000000001,
+  "words": [
+   {
+    "text": "BISA",
+    "start": 10.05,
+    "end": 10.23
+   },
+   {
+    "text": "ROBEK",
+    "start": 10.23,
+    "end": 10.638027000000001
+   }
+  ]
+ },
+ {
+  "start": 10.638027000000001,
+  "end": 11.28,
+  "words": [
+   {
+    "text": "KEDUA",
+    "start": 10.638027000000001,
+    "end": 11.28
+   }
+  ]
+ },
+ {
+  "start": 11.28,
+  "end": 12.06,
+  "words": [
+   {
+    "text": "PEMBULUH",
+    "start": 11.28,
+    "end": 11.67
+   },
+   {
+    "text": "DARAH",
+    "start": 11.67,
+    "end": 12.06
+   }
+  ]
+ },
+ {
+  "start": 12.06,
+  "end": 12.29,
+  "words": [
+   {
+    "text": "DI",
+    "start": 12.06,
+    "end": 12.09
+   },
+   {
+    "text": "MATA",
+    "start": 12.09,
+    "end": 12.29
+   }
+  ]
+ },
+ {
+  "start": 12.29,
+  "end": 12.88,
+  "words": [
+   {
+    "text": "BISA",
+    "start": 12.29,
+    "end": 12.52
+   },
+   {
+    "text": "PECAH",
+    "start": 12.52,
+    "end": 12.88
+   }
+  ]
+ },
+ {
+  "start": 12.88,
+  "end": 13.3,
+  "words": [
+   {
+    "text": "DAN",
+    "start": 12.88,
+    "end": 13.06
+   },
+   {
+    "text": "YANG",
+    "start": 13.06,
+    "end": 13.3
+   }
+  ]
+ },
+ {
+  "start": 13.3,
+  "end": 14.005261,
+  "words": [
+   {
+    "text": "PALING",
+    "start": 13.3,
+    "end": 13.67
+   },
+   {
+    "text": "PARAH",
+    "start": 13.67,
+    "end": 14.005261
+   }
+  ]
+ },
+ {
+  "start": 14.005261,
+  "end": 14.82,
+  "words": [
+   {
+    "text": "INI",
+    "start": 14.005261,
+    "end": 14.22
+   },
+   {
+    "text": "KEJADIAN",
+    "start": 14.22,
+    "end": 14.82
+   }
+  ]
+ },
+ {
+  "start": 14.82,
+  "end": 15.611927000000001,
+  "words": [
+   {
+    "text": "BENERAN",
+    "start": 14.82,
+    "end": 15.611927000000001
+   }
+  ]
+ },
+ {
+  "start": 15.611927000000001,
+  "end": 16.15,
+  "words": [
+   {
+    "text": "SEORANG",
+    "start": 15.611927000000001,
+    "end": 15.95
+   },
+   {
+    "text": "PRIA",
+    "start": 15.95,
+    "end": 16.15
+   }
+  ]
+ },
+ {
+  "start": 16.15,
+  "end": 16.64,
+  "words": [
+   {
+    "text": "DI",
+    "start": 16.15,
+    "end": 16.25
+   },
+   {
+    "text": "INGGRIS",
+    "start": 16.25,
+    "end": 16.64
+   }
+  ]
+ },
+ {
+  "start": 16.64,
+  "end": 17.44,
+  "words": [
+   {
+    "text": "NAHAN",
+    "start": 16.64,
+    "end": 17.05
+   },
+   {
+    "text": "BERSIN",
+    "start": 17.05,
+    "end": 17.44
+   }
+  ]
+ },
+ {
+  "start": 17.44,
+  "end": 18.29,
+  "words": [
+   {
+    "text": "DAN",
+    "start": 17.44,
+    "end": 17.59
+   },
+   {
+    "text": "TENGGOROKANNYA",
+    "start": 17.59,
+    "end": 18.29
+   }
+  ]
+ },
+ {
+  "start": 18.29,
+  "end": 18.710703,
+  "words": [
+   {
+    "text": "ROBEK",
+    "start": 18.29,
+    "end": 18.710703
+   }
+  ]
+ },
+ {
+  "start": 18.710703,
+  "end": 19.21,
+  "words": [
+   {
+    "text": "DIA",
+    "start": 18.710703,
+    "end": 18.9
+   },
+   {
+    "text": "NGGAK",
+    "start": 18.9,
+    "end": 19.21
+   }
+  ]
+ },
+ {
+  "start": 19.21,
+  "end": 19.92,
+  "words": [
+   {
+    "text": "BISA",
+    "start": 19.21,
+    "end": 19.46
+   },
+   {
+    "text": "NGOMONG",
+    "start": 19.46,
+    "end": 19.92
+   }
+  ]
+ },
+ {
+  "start": 19.92,
+  "end": 20.33,
+  "words": [
+   {
+    "text": "DAN",
+    "start": 19.92,
+    "end": 20.07
+   },
+   {
+    "text": "HARUS",
+    "start": 20.07,
+    "end": 20.33
+   }
+  ]
+ },
+ {
+  "start": 20.33,
+  "end": 20.85,
+  "words": [
+   {
+    "text": "MASUK",
+    "start": 20.33,
+    "end": 20.59
+   },
+   {
+    "text": "RUMAH",
+    "start": 20.59,
+    "end": 20.85
+   }
+  ]
+ },
+ {
+  "start": 20.85,
+  "end": 21.289545999999998,
+  "words": [
+   {
+    "text": "SAKIT",
+    "start": 20.85,
+    "end": 21.289545999999998
+   }
+  ]
+ },
+ {
+  "start": 21.289545999999998,
+  "end": 21.964444,
+  "words": [
+   {
+    "text": "JARANG",
+    "start": 21.289545999999998,
+    "end": 21.61
+   },
+   {
+    "text": "SIH",
+    "start": 21.61,
+    "end": 21.964444
+   }
+  ]
+ },
+ {
+  "start": 21.964444,
+  "end": 22.43,
+  "words": [
+   {
+    "text": "TAPI",
+    "start": 21.964444,
+    "end": 22.17
+   },
+   {
+    "text": "KALAU",
+    "start": 22.17,
+    "end": 22.43
+   }
+  ]
+ },
+ {
+  "start": 22.43,
+  "end": 22.88,
+  "words": [
+   {
+    "text": "LO",
+    "start": 22.43,
+    "end": 22.53
+   },
+   {
+    "text": "NGERASA",
+    "start": 22.53,
+    "end": 22.88
+   }
+  ]
+ },
+ {
+  "start": 22.88,
+  "end": 23.24,
+  "words": [
+   {
+    "text": "HIDUNG",
+    "start": 22.88,
+    "end": 23.24
+   }
+  ]
+ },
+ {
+  "start": 23.24,
+  "end": 23.63,
+  "words": [
+   {
+    "text": "LO",
+    "start": 23.24,
+    "end": 23.35
+   },
+   {
+    "text": "MULAI",
+    "start": 23.35,
+    "end": 23.63
+   }
+  ]
+ },
+ {
+  "start": 23.63,
+  "end": 24.566666666666666,
+  "words": [
+   {
+    "text": "GATAL",
+    "start": 23.63,
+    "end": 23.91
+   },
+   {
+    "text": "SEKARANG",
+    "start": 23.91,
+    "end": 24.566666666666666
+   }
+  ]
+ }
+]

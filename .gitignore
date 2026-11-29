@@ -1,0 +1,44 @@
+# ---- secrets
+.env
+.env.*
+!.env.example
+
+# ---- local tooling
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+.claude/scheduled_tasks.lock
+
+# ---- render output (regenerable, GBs)
+renders/
+**/renders/
+final/
+**/final/
+*_sheet.jpg
+renders_log*.txt
+**/renders_log*.txt
+
+# ---- Blender files (rebuilt by 01_build.py) + backups
+*.blend
+*.blend1
+*.blend2
+
+# ---- heavy media (VO, songs, mixes, video). JSON timing/captions/naskah stay tracked.
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.mp4
+*.mov
+*.f32
+*.npy
+
+# ---- reference material + branding (local only)
+referensi/
+channel_branding/
+
+# ---- build artefacts
+*.zip
